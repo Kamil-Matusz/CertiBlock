@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e1b4b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="240" rx="18" fill="url(#bg)"/>
+
+  <g opacity="0.25" stroke="#a5b4fc" stroke-width="3" fill="none">
+    <rect x="770" y="58" width="44" height="44" rx="8"/>
+    <rect x="850" y="98" width="44" height="44" rx="8"/>
+    <rect x="770" y="138" width="44" height="44" rx="8"/>
+    <rect x="930" y="58" width="44" height="44" rx="8"/>
+    <path d="M814 80 L850 120 M814 160 L850 120 M894 120 L930 80"/>
+  </g>
+
+  <g transform="translate(40 0)">
+    <polygon points="110,40 180,80 110,120 40,80" fill="#a5b4fc"/>
+    <polygon points="40,80 110,120 110,200 40,160" fill="#4f46e5"/>
+    <polygon points="110,120 180,80 180,160 110,200" fill="#6366f1"/>
+    <polyline points="124,146 140,166 166,122" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="262" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Certi<tspan fill="#a5b4fc">Block</tspan></text>
+  <text x="265" y="172" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#94a3b8">Certificates anchored on Ethereum &amp; Polygon</text>
+</svg>
